@@ -1,0 +1,26 @@
+[
+    {
+        "show_id": "H001",
+        "movie_id": "M001",
+        "screen_id": "S001",
+        "date": "2026-12-10",
+        "time": "18:00",
+        "ticket_price": 250.0
+    },
+    {
+        "show_id": "H002",
+        "movie_id": "M002",
+        "screen_id": "S002",
+        "date": "2026-12-10",
+        "time": "15:00",
+        "ticket_price": 180.0
+    },
+    {
+        "show_id": "1",
+        "movie_id": "1",
+        "screen_id": "1",
+        "date": "2026-12-06",
+        "time": "18:00",
+        "ticket_price": 200.0
+    }
+]

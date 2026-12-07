@@ -1,0 +1,37 @@
+[
+    {
+        "movie_id": "M001",
+        "title": "The Last Horizon",
+        "language": "English",
+        "duration": 120,
+        "genre": "Science Fiction"
+    },
+    {
+        "movie_id": "M002",
+        "title": "Monsoon Stories",
+        "language": "Hindi",
+        "duration": 105,
+        "genre": "Drama"
+    },
+    {
+        "movie_id": "123",
+        "title": "Rebel",
+        "language": "telugu",
+        "duration": 3,
+        "genre": "action"
+    },
+    {
+        "movie_id": "1",
+        "title": "pushpa",
+        "language": "telugu",
+        "duration": 180,
+        "genre": "action"
+    },
+    {
+        "movie_id": "2",
+        "title": "Rebel",
+        "language": "Telugu",
+        "duration": 120,
+        "genre": "Action"
+    }
+]

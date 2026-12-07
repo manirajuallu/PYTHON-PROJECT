@@ -1,0 +1,24 @@
+[
+    {
+        "booking_id": "1",
+        "customer_name": "Maniraju",
+        "show_id": "1",
+        "seat_numbers": [
+            "10"
+        ],
+        "total": 200.0,
+        "status": "ACTIVE"
+    },
+    {
+        "booking_id": "BK-0002",
+        "customer_name": "Kishore",
+        "show_id": "H001",
+        "seat_numbers": [
+            "2",
+            "4",
+            "3"
+        ],
+        "total": 750.0,
+        "status": "ACTIVE"
+    }
+]

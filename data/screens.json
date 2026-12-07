@@ -1,0 +1,17 @@
+[
+    {
+        "screen_id": "S001",
+        "screen_name": "Screen One",
+        "seat_capacity": 40
+    },
+    {
+        "screen_id": "S002",
+        "screen_name": "Screen Two",
+        "seat_capacity": 25
+    },
+    {
+        "screen_id": "1",
+        "screen_name": "screen 1",
+        "seat_capacity": 100
+    }
+]
